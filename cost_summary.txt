@@ -1,0 +1,8 @@
+Model: gemini-3.1-flash-lite, paid tier $0.25 per 1M input and $1.5 per 1M output tokens
+Tagging: 200 messages in 8 calls, 6,260 input + 4,341 output tokens
+  = $0.0404 per 1,000 messages (about Rs 3.80)
+Drafting: 10 replies in 10 calls, 3,239 input + 448 output tokens
+  = $0.1482 per 1,000 replies (about Rs 13.93)
+Tagging plus a draft for every message: $0.1886 per 1,000 messages (about Rs 17.72)
+Intent counts: {'payment_failed': 19, 'refund_request': 26, 'certificate_not_received': 24, 'login_issue': 25, 'course_access': 16, 'price_question': 34, 'job_guarantee_question': 23, 'stop_messages': 33}
+Untagged: none
